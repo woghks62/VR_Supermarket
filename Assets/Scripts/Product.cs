@@ -26,10 +26,5 @@ public class Product : MonoBehaviour
     {
         _outline.enabled = false;
     }
-
-    public void Select()
-    {
-        UIManager.Instance.PhoneText.SelectCount(_productData.DisplayName);
-        gameObject.SetActive(false);
-    }
+    
 }
