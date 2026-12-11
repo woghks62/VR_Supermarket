@@ -13,6 +13,7 @@ public class BookShelf : MonoBehaviour
 
     public void Select()
     {
+        _sockets[_socketIndex].showInteractableHoverMeshes = false;
         _socketIndex++;
         if (_socketIndex >= _sockets.Length)
         {
