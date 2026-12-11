@@ -50,7 +50,20 @@ public class BookShelf : MonoBehaviour
             }
         }
     }
+
+    public void Select()
+    {
+        Debug.Log("Select");
+        GameManager.Instance.GameData.OrganizedProduct += 1;
+        UIManager.Instance.PhoneText.SetText();
+    }
     
+    public void Deselect()
+    {
+        Debug.Log("Deselect");
+        GameManager.Instance.GameData.OrganizedProduct -= 1;
+        UIManager.Instance.PhoneText.SetText();
+    }
     
     
 }

@@ -13,6 +13,11 @@ public class PhoneText : MonoBehaviour
         _productText.text = "No Product";
     }
 
+    public void SetText()
+    {
+        _productText.text = $"{GameManager.Instance.GameData.OrganizedProduct} / {GameManager.Instance.GameData.TotalProducts}";
+    }
+
     public void SelectCount(string productName)
     {
         Debug.Log("SelectCount");
