@@ -11,15 +11,44 @@ public class BookShelf : MonoBehaviour
         _sockets[_socketIndex].socketActive = true;
     }
 
-    public void Select()
+    // public void Select()
+    // {   
+    //     _sockets[_socketIndex].showInteractableHoverMeshes = false;
+    //     _socketIndex++;
+    //     if (_socketIndex >= _sockets.Length)
+    //     {
+    //         return;
+    //     }
+    //     _sockets[_socketIndex].socketActive = true;
+    // }
+
+    public void UpdateSockets()
     {
-        _sockets[_socketIndex].showInteractableHoverMeshes = false;
-        _socketIndex++;
-        if (_socketIndex >= _sockets.Length)
+        bool foundEmptySocket = false;
+
+        foreach (var socket in _sockets)
         {
-            return;
+            if (socket.hasSelection)
+            {
+                socket.showInteractableHoverMeshes = false;
+                socket.socketActive = true;
+                continue;
+            }
+            else
+            {
+                socket.showInteractableHoverMeshes = true;
+            }
+            
+            if (!foundEmptySocket)
+            {
+                socket.socketActive = true;
+                foundEmptySocket = true;
+            }
+            else
+            {
+                socket.socketActive = false;
+            }
         }
-        _sockets[_socketIndex].socketActive = true;
     }
     
     
