@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
-public class BookShelf : MonoBehaviour
+public class ProductShelf : MonoBehaviour
 {
     [SerializeField] private XRSocketInteractor[] _sockets;
     [SerializeField] private int _socketIndex;
@@ -10,17 +10,6 @@ public class BookShelf : MonoBehaviour
     {
         _sockets[_socketIndex].socketActive = true;
     }
-
-    // public void Select()
-    // {   
-    //     _sockets[_socketIndex].showInteractableHoverMeshes = false;
-    //     _socketIndex++;
-    //     if (_socketIndex >= _sockets.Length)
-    //     {
-    //         return;
-    //     }
-    //     _sockets[_socketIndex].socketActive = true;
-    // }
 
     public void UpdateSockets()
     {

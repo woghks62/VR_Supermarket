@@ -1,5 +1,6 @@
 public enum ProductCategory
 {
-    Book,
-    Video,
+    Food = 0,
+    Beverage = 1,
+    Household = 2,
 }

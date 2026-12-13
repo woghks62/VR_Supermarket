@@ -175,7 +175,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -187,7 +187,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Select
         m_Mode: 1
         m_Arguments:
@@ -202,7 +202,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -214,7 +214,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Deselect
         m_Mode: 1
         m_Arguments:
@@ -438,7 +438,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -450,7 +450,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Select
         m_Mode: 1
         m_Arguments:
@@ -465,7 +465,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -477,7 +477,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Deselect
         m_Mode: 1
         m_Arguments:
@@ -916,7 +916,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -928,7 +928,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Select
         m_Mode: 1
         m_Arguments:
@@ -943,7 +943,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -955,7 +955,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Deselect
         m_Mode: 1
         m_Arguments:
@@ -2249,7 +2249,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -2261,7 +2261,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Select
         m_Mode: 1
         m_Arguments:
@@ -2276,7 +2276,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -2288,7 +2288,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Deselect
         m_Mode: 1
         m_Arguments:
@@ -2583,6 +2583,7 @@ MonoBehaviour:
   _product:
   - {fileID: 8648624193044981622, guid: d5562914a05f46343bc7684297cb689a, type: 3}
   - {fileID: 1232340210801624592, guid: 2a4c51fdfb712c74cb6961de9f8a825d, type: 3}
+  - {fileID: 8648624193044981622, guid: ec5e29e26e076ba923da4cd26d3bc1a1, type: 3}
   _spawnAreas:
   - {fileID: 1128188726}
   - {fileID: 881508736}
@@ -2827,7 +2828,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -2839,7 +2840,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Select
         m_Mode: 1
         m_Arguments:
@@ -2854,7 +2855,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -2866,7 +2867,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Deselect
         m_Mode: 1
         m_Arguments:
@@ -2998,7 +2999,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -3010,7 +3011,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Select
         m_Mode: 1
         m_Arguments:
@@ -3025,7 +3026,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -3037,7 +3038,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Deselect
         m_Mode: 1
         m_Arguments:
@@ -3679,7 +3680,7 @@ GameObject:
   - component: {fileID: 1532237636}
   - component: {fileID: 1532237635}
   m_Layer: 0
-  m_Name: BookShelf
+  m_Name: ProductShelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3696,7 +3697,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6b29b38c58bd76c45a6a4b9be5fc8c42, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BookShelf
+  m_EditorClassIdentifier: Assembly-CSharp::ProductShelf
   _sockets:
   - {fileID: 285609540}
   - {fileID: 66554157}
@@ -3895,7 +3896,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -3907,7 +3908,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Select
         m_Mode: 1
         m_Arguments:
@@ -3922,7 +3923,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: UpdateSockets
         m_Mode: 1
         m_Arguments:
@@ -3934,7 +3935,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1532237635}
-        m_TargetAssemblyTypeName: BookShelf, Assembly-CSharp
+        m_TargetAssemblyTypeName: ProductShelf, Assembly-CSharp
         m_MethodName: Deselect
         m_Mode: 1
         m_Arguments:
