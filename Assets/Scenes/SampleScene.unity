@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 66554159}
   - component: {fileID: 66554158}
   - component: {fileID: 66554157}
+  - component: {fileID: 66554160}
   m_Layer: 0
   m_Name: GameObject (1)
   m_TagString: Untagged
@@ -274,6 +275,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1532237636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &66554160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 66554156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e76f94ade1d03a438cf16b235bdcc5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SocketEventHandler
 --- !u!1 &101002477
 GameObject:
   m_ObjectHideFlags: 0
@@ -398,6 +411,7 @@ GameObject:
   - component: {fileID: 140510519}
   - component: {fileID: 140510518}
   - component: {fileID: 140510517}
+  - component: {fileID: 140510520}
   m_Layer: 0
   m_Name: GameObject (6)
   m_TagString: Untagged
@@ -537,6 +551,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1532237636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &140510520
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 140510516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e76f94ade1d03a438cf16b235bdcc5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SocketEventHandler
 --- !u!1 &146483060
 GameObject:
   m_ObjectHideFlags: 0
@@ -876,6 +902,7 @@ GameObject:
   - component: {fileID: 285609542}
   - component: {fileID: 285609541}
   - component: {fileID: 285609540}
+  - component: {fileID: 285609543}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -1015,6 +1042,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1532237636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &285609543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 285609539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e76f94ade1d03a438cf16b235bdcc5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SocketEventHandler
 --- !u!1 &311924830
 GameObject:
   m_ObjectHideFlags: 0
@@ -1985,6 +2024,7 @@ GameObject:
   - component: {fileID: 805588216}
   - component: {fileID: 805588215}
   - component: {fileID: 805588214}
+  - component: {fileID: 805588217}
   m_Layer: 0
   m_Name: GameObject (4)
   m_TagString: Untagged
@@ -2124,6 +2164,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1532237636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &805588217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805588213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e76f94ade1d03a438cf16b235bdcc5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SocketEventHandler
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -2581,9 +2633,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProductSpawner
   _product:
-  - {fileID: 8648624193044981622, guid: d5562914a05f46343bc7684297cb689a, type: 3}
-  - {fileID: 1232340210801624592, guid: 2a4c51fdfb712c74cb6961de9f8a825d, type: 3}
-  - {fileID: 8648624193044981622, guid: ec5e29e26e076ba923da4cd26d3bc1a1, type: 3}
+  - {fileID: 7082519969417558792, guid: 1309f7ae99338c0489566903d6174a29, type: 3}
+  - {fileID: 5365967003500759933, guid: 77d763b40801b8649bdf5f5495bc6b88, type: 3}
+  - {fileID: 3751176888442945227, guid: 0c250f5dab3b07140b2fc3f25b524ad9, type: 3}
   _spawnAreas:
   - {fileID: 1128188726}
   - {fileID: 881508736}
@@ -2824,6 +2876,7 @@ GameObject:
   - component: {fileID: 1129338438}
   - component: {fileID: 1129338437}
   - component: {fileID: 1129338436}
+  - component: {fileID: 1129338439}
   m_Layer: 0
   m_Name: GameObject (2)
   m_TagString: Untagged
@@ -2963,6 +3016,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1532237636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1129338439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1129338435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e76f94ade1d03a438cf16b235bdcc5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SocketEventHandler
 --- !u!4 &1186609572 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8849414207674852688, guid: bb91fcbcb3cc896468b372b1c762bfab, type: 3}
@@ -3107,6 +3172,7 @@ GameObject:
   - component: {fileID: 1259451315}
   - component: {fileID: 1259451314}
   - component: {fileID: 1259451313}
+  - component: {fileID: 1259451316}
   m_Layer: 0
   m_Name: GameObject (3)
   m_TagString: Untagged
@@ -3246,6 +3312,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1532237636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1259451316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1259451312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e76f94ade1d03a438cf16b235bdcc5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SocketEventHandler
 --- !u!1 &1464640480
 GameObject:
   m_ObjectHideFlags: 0
@@ -3747,6 +3825,7 @@ MonoBehaviour:
   - {fileID: 1948686390}
   - {fileID: 140510517}
   _socketIndex: 0
+  _productCategory: 0
 --- !u!4 &1532237636
 Transform:
   m_ObjectHideFlags: 0
@@ -4008,6 +4087,7 @@ GameObject:
   - component: {fileID: 1948686392}
   - component: {fileID: 1948686391}
   - component: {fileID: 1948686390}
+  - component: {fileID: 1948686393}
   m_Layer: 0
   m_Name: GameObject (5)
   m_TagString: Untagged
@@ -4147,6 +4227,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1532237636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1948686393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1948686389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e76f94ade1d03a438cf16b235bdcc5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SocketEventHandler
 --- !u!4 &2033175028 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2761784063978902506, guid: c1800acf6366418a9b5f610249000331, type: 3}
