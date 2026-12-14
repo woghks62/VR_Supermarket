@@ -9,7 +9,7 @@ public class SpawnArea : MonoBehaviour
         Vector3 randomPosition =
             new Vector3(
                 Random.Range(-_spawnAreaSize.x, _spawnAreaSize.x),
-                3f,
+                0f,
                 Random.Range(-_spawnAreaSize.z, _spawnAreaSize.z)
             );
         
