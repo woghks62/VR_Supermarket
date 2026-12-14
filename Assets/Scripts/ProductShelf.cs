@@ -60,15 +60,15 @@ public class ProductShelf : MonoBehaviour
         }
         */
         
-        GameManager.Instance.GameData.OrganizedProduct += 1;
-        UIManager.Instance.PhoneText.SetText();
+        // GameManager.Instance.GameData.OrganizedProduct += 1;
+        // UIManager.Instance.PhoneText.SetText();
     }
     
     public void Deselect()
     {
         Debug.Log("Deselect");
-        GameManager.Instance.GameData.OrganizedProduct -= 1;
-        UIManager.Instance.PhoneText.SetText();
+        // GameManager.Instance.GameData.OrganizedProduct -= 1;
+        // UIManager.Instance.PhoneText.SetText();
     }
 
     /*public void CheckProduct(IXRSelectInteractable interactable)

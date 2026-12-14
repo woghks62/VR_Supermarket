@@ -36,6 +36,11 @@ public class SocketEventHandler : MonoBehaviour
                 Debug.Log("카테고리가 달라요");
                 product.ChangeColor();
             }
+            else
+            {
+                GameManager.Instance.AddProduct();
+                UIManager.Instance.PhoneText.SetText();
+            }
         }
     }
 
@@ -44,6 +49,12 @@ public class SocketEventHandler : MonoBehaviour
         if (args.interactableObject.transform.TryGetComponent<Product>(out var product))
         {
             product.ResetColor();
+            
+            if (product.ProductData.Category == _productShelf.ProductCategory)
+            {
+                GameManager.Instance.RemoveProduct();
+                UIManager.Instance.PhoneText.SetText();
+            }
         }
     }
 }
