@@ -15,4 +15,4 @@ MonoBehaviour:
   _id: 03
   _displayName: ToiletPaper
   _category: 2
-  _spawnAmount: 300
+  _spawnAmount: 100
