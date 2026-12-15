@@ -14,8 +14,8 @@ public class Product : MonoBehaviour
 
     private void Awake()
     {
-        _outline = GetComponent<Outline>();
-        _renderer = GetComponent<Renderer>();
+        _outline = GetComponentInChildren<Outline>();
+        _renderer = GetComponentInChildren<Renderer>();
         _propBlock = new MaterialPropertyBlock();
         InitColor();
     }
