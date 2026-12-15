@@ -20,18 +20,24 @@ public class PhoneText : MonoBehaviour
 
     public void SetText()
     {
-        _productText.text = $"{GameManager.Instance.GameData.OrganizedProduct} / {GameManager.Instance.GameData.TotalProducts}";
-        _shelfText.text = $"{GameManager.Instance.GameData.OrganizedShelf} / {GameManager.Instance.GameData.TotalShelfs}";
+        _productText.text = $"{PlayManager.Instance.GameData.OrganizedProduct} / {PlayManager.Instance.GameData.TotalProducts}";
+        _shelfText.text = $"{PlayManager.Instance.GameData.OrganizedShelf} / {PlayManager.Instance.GameData.TotalShelfs}";
     }
 
     public void SelectShelf()
     {
-        GameManager.Instance.GameData.OrganizedShelf++;
+        PlayManager.Instance.GameData.OrganizedShelf++;
         SetText();
-        if (GameManager.Instance.GameData.OrganizedShelf >= GameManager.Instance.GameData.TotalShelfs)
+        if (PlayManager.Instance.GameData.OrganizedShelf >= PlayManager.Instance.GameData.TotalShelfs)
         {
-            _gamePanel.SetActive(false);
-            _clearPanel.SetActive(true);
+            Clear();
         }
+    }
+
+    private void Clear()
+    {
+        _gamePanel.SetActive(false);
+        _clearPanel.SetActive(true);
+        PlayManager.Instance.Clear();
     }
 }

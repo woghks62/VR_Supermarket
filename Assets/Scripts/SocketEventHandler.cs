@@ -38,7 +38,7 @@ public class SocketEventHandler : MonoBehaviour
             }
             else
             {
-                GameManager.Instance.AddProduct();
+                PlayManager.Instance.GameData.OrganizedProduct++;
                 UIManager.Instance.PhoneText.SetText();
             }
         }
@@ -52,7 +52,7 @@ public class SocketEventHandler : MonoBehaviour
             
             if (product.ProductData.Category == _productShelf.ProductCategory)
             {
-                GameManager.Instance.RemoveProduct();
+                PlayManager.Instance.GameData.OrganizedProduct--;
                 UIManager.Instance.PhoneText.SetText();
             }
         }

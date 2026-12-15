@@ -1,16 +1,19 @@
 using UnityEngine;
 
-public class GameManager : MonoBehaviour
+public class PlayManager : MonoBehaviour
 {
-    public static GameManager Instance;
+    public static PlayManager Instance;
 
     [SerializeField] private GameData _gameData;
     public GameData GameData => _gameData;
+    
+    [SerializeField] private GameObject _exitBox;
     
     private void Awake()
     {
         Instance = this;
         Init();
+        _exitBox.SetActive(true);
     }
 
     private void Init()
@@ -18,14 +21,9 @@ public class GameManager : MonoBehaviour
         _gameData.OrganizedProduct = 0;
         _gameData.OrganizedShelf = 0;
     }
-    
-    public void AddProduct()
-    {
-        _gameData.OrganizedProduct += 1;
-    }
 
-    public void RemoveProduct()
+    public void Clear()
     {
-        _gameData.OrganizedProduct -= 1;
+        _exitBox.SetActive(false);
     }
 }
