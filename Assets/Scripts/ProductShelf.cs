@@ -115,6 +115,7 @@ public class ProductShelf : MonoBehaviour
     private void Clear()
     {
         // 클리어 이펙트 추가
+        UIManager.Instance.PhoneText.SelectShelf();
         Debug.Log("Select Clear");
     }
     
