@@ -23,7 +23,7 @@ public class GameManager : MonoBehaviour
         _gameData.OrganizedProduct += 1;
         if (_gameData.OrganizedProduct >= _gameData.TotalProducts)
         {
-            Debug.Log("clear");
+            //Debug.Log("clear");
         }
     }
 

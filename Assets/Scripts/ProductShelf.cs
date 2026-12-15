@@ -10,10 +10,17 @@ public class ProductShelf : MonoBehaviour
 
     [SerializeField] private ProductCategory _productCategory;
     public ProductCategory ProductCategory => _productCategory;
+
+    [SerializeField] private int _clearCount;
+    //[SerializeField] private int _currentCount;
+    [SerializeField] private int _currentClearCount;
+
+    [SerializeField] private string _id = "";
     
     private void Start()
     {
         _sockets[_socketIndex].socketActive = true;
+        _clearCount = _sockets.Length;
     }
 
     public void UpdateSockets()
@@ -48,44 +55,69 @@ public class ProductShelf : MonoBehaviour
     public void Select()
     {
         Debug.Log("Select");
+        Test();
+    }
 
-        /*
+    private void Test()
+    {
+        Debug.Log("Test");
+        if (_id == "")
+        {
+            Debug.Log("id 없음");
+            // id가 null이고 0번째 인덱스에 오브젝트가 있을때
+            if (_sockets[0].hasSelection)
+            {
+                if (_sockets[0].interactablesSelected[0].transform.TryGetComponent<Product>(out var product))
+                {
+                    _id = product.ProductData.Id;
+                    Debug.Log($"id={_id}");    
+                }
+            }    
+        }
+
         foreach (var socket in _sockets)
         {
             if (socket.hasSelection)
             {
-                var interactable = socket.interactablesSelected[0];
-                CheckProduct(interactable);
+                if (socket.interactablesSelected[0].transform.TryGetComponent<Product>(out var product))
+                {
+                    if (_id == product.ProductData.Id)
+                    {
+                        _currentClearCount++;
+                        Debug.Log($"count={_currentClearCount}");
+                        
+
+                        if (_currentClearCount == _clearCount)
+                        {
+                            Clear();
+                        }
+                    }
+                }
             }
         }
-        */
-        
-        // GameManager.Instance.GameData.OrganizedProduct += 1;
-        // UIManager.Instance.PhoneText.SetText();
+
+        _currentClearCount = 0;
     }
+    
     
     public void Deselect()
     {
+        if (!_sockets[0].hasSelection)
+        {
+            _id = "";
+        }
+        
+        
         Debug.Log("Deselect");
-        // GameManager.Instance.GameData.OrganizedProduct -= 1;
-        // UIManager.Instance.PhoneText.SetText();
+
     }
 
-    /*public void CheckProduct(IXRSelectInteractable interactable)
+    private void Clear()
     {
-        Debug.Log("CheckProduct");
-
-        if (interactable.transform.TryGetComponent<Product>(out var product))
-        {
-            if (product.ProductData.Category != _productCategory)
-            {
-                Debug.Log("카테고리가 달라요");
-                product.ChangeColor();
-            }
-        } 
-        
-        Debug.Log(interactable.transform.gameObject.name);
-    }*/
+        // 클리어 이펙트 추가
+        Debug.Log("Select Clear");
+    }
+    
     
     
 }
